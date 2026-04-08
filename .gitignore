@@ -1,0 +1,16 @@
+# Database (contains personal task data)
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# uv
+uv.lock
+
+# OS
+.DS_Store
